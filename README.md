@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0821-shortest-distance-to-a-character](https://github.com/PushkarBhoge/leetcode/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/PushkarBhoge/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/PushkarBhoge/leetcode/tree/master/0867-transpose-matrix) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/PushkarBhoge/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/PushkarBhoge/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/PushkarBhoge/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PushkarBhoge/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/PushkarBhoge/leetcode/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/PushkarBhoge/leetcode/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/PushkarBhoge/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/PushkarBhoge/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Math
 |  |
 | ------- |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/PushkarBhoge/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/PushkarBhoge/leetcode/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/PushkarBhoge/leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/PushkarBhoge/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [3731-find-missing-elements](https://github.com/PushkarBhoge/leetcode/tree/master/3731-find-missing-elements) |
 ## Stack
 |  |
@@ -536,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/PushkarBhoge/leetcode/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/PushkarBhoge/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/PushkarBhoge/leetcode/tree/master/0867-transpose-matrix) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/PushkarBhoge/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -555,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/PushkarBhoge/leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/PushkarBhoge/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Data Stream
 |  |
 | ------- |
